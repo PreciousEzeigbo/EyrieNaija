@@ -12,6 +12,8 @@ from fastapi.websockets import WebSocket
 from routes.graphapis.schemas import graphql_app
 
 
+import utils.transport
+import utils.session
 api = FastAPI(
     title="Fastapi and GraphQl Api",
     description=
